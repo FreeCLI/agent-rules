@@ -1,4 +1,4 @@
-# agent-rules (openshellorg)
+# agent-rules (FreeCLI)
 
 Org overlay for agent rules. Shared portable rules and Cursor skills are **not** copied here - a git submodule would pin a SHA and go stale.
 
