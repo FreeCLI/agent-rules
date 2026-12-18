@@ -1,5 +1,7 @@
 = Changelog
 
+See also: https://docs.freecli.org/freecli/changelog.html[FreeCLI Combined Changelog^].
+
 == 2026-12-05
 
 === Renamed for FreeCLI
